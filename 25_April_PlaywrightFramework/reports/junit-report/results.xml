@@ -1,0 +1,64 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="1" errors="0" time="15.007139">
+<testsuite name="positiveLogin.spec.js" timestamp="2026-10-02T18:50:39.598Z" hostname="chromium" tests="3" failures="0" skipped="1" time="11.922" errors="0">
+<testcase name="Valid use can log in" classname="positiveLogin.spec.js" time="3.265">
+<system-out>
+<![CDATA[[2026-10-03 00:20:46] [[32MINFO[39M] BasePage initialized for page: about:blank
+[2026-10-03 00:20:46] [[32MINFO[39M] BasePage initialized for page: about:blank
+[2026-10-03 00:20:46] [[32MINFO[39M] ========== TEST START: Valid use can log in ==========
+[2026-10-03 00:20:46] [[32MINFO[39M] STEP 1: Starting login validation test
+[2026-10-03 00:20:46] [[32MINFO[39M] STEP 1: Opening Login page
+[2026-10-03 00:20:46] [[32MINFO[39M] STEP 1: Navigating to: /
+[2026-10-03 00:20:47] [[32MINFO[39M] Navigation completed to: /
+[2026-10-03 00:20:47] [[32MINFO[39M] Login page opened successfully
+[2026-10-03 00:20:47] [[32MINFO[39M] STEP 2: Performing login flow
+[2026-10-03 00:20:47] [[32MINFO[39M] STEP 3: Filling locator with provided text
+[2026-10-03 00:20:47] [[32MINFO[39M] Fill action completed successfully
+[2026-10-03 00:20:47] [[32MINFO[39M] STEP 3: Filling locator with provided text
+[2026-10-03 00:20:47] [[32MINFO[39M] Fill action completed successfully
+[2026-10-03 00:20:47] [[32MINFO[39M] STEP 2: Clicking locator
+[2026-10-03 00:20:47] [[32MINFO[39M] Click action completed successfully
+[2026-10-03 00:20:47] [[32MINFO[39M] Login submission completed
+[2026-10-03 00:20:47] [[32MINFO[39M] STEP 3: Checking whether inventory page is loaded
+[2026-10-03 00:20:47] [[32MINFO[39M] Inventory page loaded status: true
+[2026-10-03 00:20:47] [[32MINFO[39M] STEP 2: Login validation completed successfully
+[2026-10-03 00:20:47] [[32MINFO[39M] ✅ TEST PASSED: Valid use can log in
+]]>
+</system-out>
+</testcase>
+<testcase name="Valid user can log in with" classname="positiveLogin.spec.js" time="8.657">
+<system-out>
+<![CDATA[[2026-10-03 00:20:45] [[32MINFO[39M] BasePage initialized for page: about:blank
+[2026-10-03 00:20:45] [[32MINFO[39M] STEP 1: Opening Login page
+[2026-10-03 00:20:45] [[32MINFO[39M] STEP 1: Navigating to: /
+[2026-10-03 00:20:46] [[32MINFO[39M] Navigation completed to: /
+[2026-10-03 00:20:46] [[32MINFO[39M] Login page opened successfully
+[2026-10-03 00:20:46] [[32MINFO[39M] STEP 2: Performing login flow
+[2026-10-03 00:20:46] [[32MINFO[39M] STEP 3: Filling locator with provided text
+[2026-10-03 00:20:47] [[32MINFO[39M] Fill action completed successfully
+[2026-10-03 00:20:47] [[32MINFO[39M] STEP 3: Filling locator with provided text
+[2026-10-03 00:20:47] [[32MINFO[39M] Fill action completed successfully
+[2026-10-03 00:20:47] [[32MINFO[39M] STEP 2: Clicking locator
+[2026-10-03 00:20:47] [[32MINFO[39M] Click action completed successfully
+[2026-10-03 00:20:47] [[32MINFO[39M] Login submission completed
+[2026-10-03 00:20:47] [[32MINFO[39M] BasePage initialized for page: https://www.saucedemo.com/inventory.html
+[2026-10-03 00:20:47] [[32MINFO[39M] ========== TEST START: Valid user can log in with ==========
+[2026-10-03 00:20:47] [[32MINFO[39M] STEP 1: Adding Sauce Labs Backpack to cart
+[2026-10-03 00:20:47] [[32MINFO[39M] STEP 1: Adding product to cart: Sauce Labs Backpack
+[2026-10-03 00:20:47] [[32MINFO[39M] STEP 2: Clicking locator
+[2026-10-03 00:20:48] [[32MINFO[39M] Click action completed successfully
+[2026-10-03 00:20:48] [[32MINFO[39M] Product added to cart: Sauce Labs Backpack
+[2026-10-03 00:20:53] [[32MINFO[39M] STEP 2: Cart action completed
+[2026-10-03 00:20:53] [[32MINFO[39M] ✅ TEST PASSED: Valid user can log in with
+]]>
+</system-out>
+</testcase>
+<testcase name="Failure Check" classname="positiveLogin.spec.js">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>

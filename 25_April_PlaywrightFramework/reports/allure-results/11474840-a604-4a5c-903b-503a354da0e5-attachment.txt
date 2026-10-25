@@ -1,0 +1,20 @@
+[2026-10-03 00:20:46] [INFO] BasePage initialized for page: about:blank
+[2026-10-03 00:20:46] [INFO] BasePage initialized for page: about:blank
+[2026-10-03 00:20:46] [INFO] ========== TEST START: Valid use can log in ==========
+[2026-10-03 00:20:46] [INFO] STEP 1: Starting login validation test
+[2026-10-03 00:20:46] [INFO] STEP 1: Opening Login page
+[2026-10-03 00:20:46] [INFO] STEP 1: Navigating to: /
+[2026-10-03 00:20:47] [INFO] Navigation completed to: /
+[2026-10-03 00:20:47] [INFO] Login page opened successfully
+[2026-10-03 00:20:47] [INFO] STEP 2: Performing login flow
+[2026-10-03 00:20:47] [INFO] STEP 3: Filling locator with provided text
+[2026-10-03 00:20:47] [INFO] Fill action completed successfully
+[2026-10-03 00:20:47] [INFO] STEP 3: Filling locator with provided text
+[2026-10-03 00:20:47] [INFO] Fill action completed successfully
+[2026-10-03 00:20:47] [INFO] STEP 2: Clicking locator
+[2026-10-03 00:20:47] [INFO] Click action completed successfully
+[2026-10-03 00:20:47] [INFO] Login submission completed
+[2026-10-03 00:20:47] [INFO] STEP 3: Checking whether inventory page is loaded
+[2026-10-03 00:20:47] [INFO] Inventory page loaded status: true
+[2026-10-03 00:20:47] [INFO] STEP 2: Login validation completed successfully
+[2026-10-03 00:20:47] [INFO] ✅ TEST PASSED: Valid use can log in

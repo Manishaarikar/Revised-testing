@@ -1,0 +1,9 @@
+# Keep standalone project repositories separate from this parent repository.
+/Automation-git-practice/
+/FR/
+/Farmework_Practice/
+/FrameworkFinal/
+/Playwright_Javascript_dailyPractice/
+
+# Dependencies are installed locally for each project.
+**/node_modules/
